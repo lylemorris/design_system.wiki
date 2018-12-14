@@ -30,3 +30,15 @@ Keep the menu label or description in view when the drop-down is open. Menu titl
 Keep global navigation options out of drop-down menus on desktop. Burying your site’s top-level categories can be detrimental to user success on any site.
 
 Support keyboard input to navigate within a drop-down. Drop-downs (both menus and boxes) should support not only mouse input, but keys as well. In drop-down menus, access keys should enable users to quickly select a visible option without using the mouse. In a drop-down box, users should be able to type a letter and quickly navigate to options starting with that letter.These alternative options will alleviate some of the problems caused by long drop-down lists, and also improve accessibly for blind users.
+
+## Multiple Select Dropdown
+The multiple select drop down provides the user with a standard dropdown, but rather than selecting a single option the user is able to select multiple options with the checkbox. This component has many applications and is popular in customizing viewable content using filters. The multiple select drown down can be customized based on experience. Some of the examples are shown below.
+
+The default multiple select dropdown components is a combination of a Dropdown menu and checkboxes. When a single (or two) items are selected the options will be displayed in the input depending upon width. If more options are selected that will not fit in the determined input width, data labeling should indicate to the user how many items are select in this component.
+
+**Multiple Select Dropdown with Search Option**
+The multiple select dropdown can be customized with various over inputs. If you are dealing with a lot of data options using a search input will provide a quick and easy data selection for the user  rather than continuously scrolling.
+
+**Multiple Select Dropdown with Bucketed Items**
+The multiple select dropdown can be customized with bucketing the selected options for easy user visibility especially dealing with a large about of selectable options. This option will help reduce the user spending time scrolling through the data to determine what has been selected.
+

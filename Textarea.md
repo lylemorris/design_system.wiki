@@ -1,0 +1,3 @@
+A textarea field is similar to the text input but allows the person who’s filling in the form to enter multiple lines of information, rather than a single line, and thus is better for free-form text entry.
+
+Another benefit of using labels is that the user can click on the label itself to set focus to the form element. This is useful to some with motor disabilities, particularly when selecting small checkboxes and radio buttons. Clicking adjacent labels provides an easy way to check for proper form labeling.

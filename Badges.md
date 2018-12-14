@@ -1,0 +1,1 @@
+Badges are generally used for emphasizing a numerical characteristic/value of an object. They provide a quick visual indicator for the user to determine the numerical values like tallies and other quantities. Badges provide a quick visual indicator for the user to determine the numerical values like tallies and other quantities.
